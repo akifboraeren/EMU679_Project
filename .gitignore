@@ -221,3 +221,25 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Gurobi (lisans anahtarı repoya girmemeli)
+gurobi.lic
+*.log
+*.lp
+*.mps
+*.sol
+*.ilp
+
+# LaTeX
+*.aux
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.out
+*.toc
+*.synctex.gz
+
+# Sistem
+.DS_Store
+Thumbs.db
